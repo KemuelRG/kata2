@@ -1,4 +1,4 @@
 package software.ulpgc.is2.kata2;
 
-public record Movie() {
+public record Movie(String name, int duration) {
 }
